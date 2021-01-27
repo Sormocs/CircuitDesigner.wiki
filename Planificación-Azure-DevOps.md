@@ -1,1 +1,1 @@
-Link del projecto: https://dev.azure.com/sermartbo/Circuit%20Designer
+Link del proyecto: https://dev.azure.com/sermartbo/Circuit%20Designer
