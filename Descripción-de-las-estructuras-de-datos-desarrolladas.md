@@ -34,5 +34,30 @@ class Grafo:
             self.aristas.append([inicio,fin,valor])
             self.vertices[inicio].AgregarVecino(fin, valor)
 ```
+Clase Vertice utilizada para el grafo
+```
+class Vertice:
 
+    """Clase que crea los nodos que iran almacenos en el grafo
+    """
+
+    def __init__(self, i,n,v,a,t,pos):
+
+        self.id = i
+        self.vecinos = []
+        self.visitado = False
+        self.padre = None
+        self.name = n
+        self.v = v
+        self.a = a
+        self.t = t
+        self.distancia = float('inf')
+        self.pos = pos
+
+    def AgregarVecino(self, vertice, valor):
+
+        """agrega una arista que conecta 2 nodos, recibe el nodo al cual se quiere conectar y el valor de dicha arista"""
+
+        if id not in self.vecinos:
+            self.vecinos.append([vertice, valor])
 ```
