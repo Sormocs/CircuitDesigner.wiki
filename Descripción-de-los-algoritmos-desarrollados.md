@@ -118,3 +118,10 @@ Algoritmos de ordenamiento QuickSort y ShellSort para ordenar los nodos de forma
                 lista[j] = temp
             interval // 2
 ```
+
+Write
+```
+```
+Read
+```
+```
