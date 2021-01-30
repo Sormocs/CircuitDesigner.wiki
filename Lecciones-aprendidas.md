@@ -1,1 +1,5 @@
-.
+* Se logró entender el concepto de "netlist file" y lograr aplicarlo de forma en que se pueda guardar y cargar dicha información, donde se recomienda tener dicho orden para guardar la información y a la vez cargarla, además de usar algún tipo de herramienta que permite el guardado y el cargar la información como json. Por último investigar o planear una manera más óptima para ambos casos para un caso a futuro sea más sencillo el proceso.
+
+* Aplicar y desarrollar conocimientos de electrónica donde se aplicaron a la parte de simulación de circuito, donde se aplicó y se entendió una manera la ley de ohm. A futuro se recomendaría investigar una manera de implementar la parte gráfica junto al grafo, debido a que se complicó lograr integrar la parte gráfica donde se vean las resistencias, sus uniones y la fuente con el grafo.
+
+* Se aprendió la forma de implementar un grafo donde es posible insertar aristas o vértices de forma sencilla, además de comprender la forma y utilizar algoritmos como dijkstra, además se logró entender como eliminar un vértice o arista del grafo. A futuro se recomendaría entender más a profundidad todos los conceptos de un grafo, funcionalidades y formas de implementarlos junto a los algoritmos desarrollados para grafos.
