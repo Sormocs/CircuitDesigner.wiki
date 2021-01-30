@@ -104,10 +104,11 @@ Método de ordenación interna basado en la partición que ordenar n elementos e
 
                 return j
 
+```
 ## **Algoritmos de ordenamiento ShellSort**
 
 Método de ordenación interna basado en comparaciones e intercambios, el cual divide la lista original en varias sublistas pequeñas que son elegidas por un incremento i, lo que significa que la sublista está creada por los items que están separados por i items, estas sublistas son ordenadas por medio de inserción.
-
+```
     def ShellSort(self,lista, n):
 
         """Algortimos de ordenamiento de shellsort"""
@@ -195,6 +196,7 @@ def Write(graph, nodes, s_edges,c_names,c_values,name):
 
     with open(name+'.json','w') as file:
         json.dump(data,file)
+
 ```
 ## **Read**
 
