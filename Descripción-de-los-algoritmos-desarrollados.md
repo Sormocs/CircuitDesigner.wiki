@@ -68,7 +68,9 @@ Se le pasa el vértice desde el cual queremos que sea nuestro vértice inicial y
 
 ```
 
-## **Algoritmos de ordenamiento QuickSort y ShellSort forma ascendente y descendente**
+## **Algoritmos de ordenamiento QuickSort**
+
+Método de ordenación interna basado en la partición que ordenar n elementos en un tiempo proporcional a n log n, mediante el uso de un pivote y sublistas por lo que la eficiencia y velocidad de ordenamiento que presenta es alta.
 
 ```
     def QuickSort(self,lista, start, end):
@@ -101,6 +103,10 @@ Se le pasa el vértice desde el cual queremos que sea nuestro vértice inicial y
             else:
 
                 return j
+
+## **Algoritmos de ordenamiento ShellSort**
+
+Método de ordenación interna basado en comparaciones e intercambios, el cual divide la lista original en varias sublistas pequeñas que son elegidas por un incremento i, lo que significa que la sublista está creada por los items que están separados por i items, estas sublistas son ordenadas por medio de inserción.
 
     def ShellSort(self,lista, n):
 
