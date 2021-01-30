@@ -68,7 +68,7 @@ Se le pasa el vértice desde el cual queremos que sea nuestro vértice inicial y
 
 ```
 
-## **Algoritmos de ordenamiento QuickSort**
+## **Algoritmo de ordenamiento QuickSort**
 
 Método de ordenación interna basado en la partición que ordenar n elementos en un tiempo proporcional a n log n, mediante el uso de un pivote y sublistas por lo que la eficiencia y velocidad de ordenamiento que presenta es alta.
 
@@ -105,7 +105,7 @@ Método de ordenación interna basado en la partición que ordenar n elementos e
                 return j
 
 ```
-## **Algoritmos de ordenamiento ShellSort**
+## **Algoritmo de ordenamiento ShellSort**
 
 Método de ordenación interna basado en comparaciones e intercambios, el cual divide la lista original en varias sublistas pequeñas que son elegidas por un incremento i, lo que significa que la sublista está creada por los items que están separados por i items, estas sublistas son ordenadas por medio de inserción.
 ```
