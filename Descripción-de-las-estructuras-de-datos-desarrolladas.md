@@ -1,4 +1,5 @@
-Grafo. Se utilizo para almacenar los vértices y sus conexiones para poder aplicar algoritmos que indiquen el camino más corto entre nodos.
+## **Grafo**
+Se utilizo para almacenar los vértices y sus conexiones para poder aplicar algoritmos que indiquen el camino más corto entre nodos.
 
 ```
 class Grafo:
