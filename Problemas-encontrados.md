@@ -2,3 +2,5 @@
 
 * No se logró desarrollar un algoritmo eficiente para la detección del circuito en paralelo, haciendo imposible realizar los cálculos correctamente cuando el circuito se encuentra en forma paralela.
 
+* En ocasiones al eliminar un vértice o una arista el programa puede fallar.
+
