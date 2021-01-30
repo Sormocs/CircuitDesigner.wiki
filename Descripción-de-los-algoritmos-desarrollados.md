@@ -1,4 +1,4 @@
-Algoritmo Dijkstra´s
+## **Algoritmo Dijkstra´s**
 
 Se le pasa el vértice desde el cual queremos que sea nuestro vértice inicial y al cual genera el camino más corto, también usaremos un algoritmo que se genere el mínimo de la lista no visitamos y el método Camino donde se genera la lista con los nodos visitados en el camino más corto además de su valor.
 
@@ -68,7 +68,7 @@ Se le pasa el vértice desde el cual queremos que sea nuestro vértice inicial y
 
 ```
 
-Algoritmos de ordenamiento QuickSort y ShellSort para ordenar los nodos de forma ascendente y descendente.
+## **Algoritmos de ordenamiento QuickSort y ShellSort forma ascendente y descendente**
 
 ```
     def QuickSort(self,lista, start, end):
@@ -119,7 +119,7 @@ Algoritmos de ordenamiento QuickSort y ShellSort para ordenar los nodos de forma
             interval // 2
 ```
 
-Write
+## **Write**
 Write es la funcion encargada de escribir el grafo en un archivo .json para asi poder realizar las funcionalidades tanto de importar como de exportar, recibe el grafo, la posición de los nodos, la lista de las aristas, los nombres y valores de cada componente y el nombre con el que se desea guardar el circuito.
 ```
 def Write(graph, nodes, s_edges,c_names,c_values,name):
@@ -190,7 +190,7 @@ def Write(graph, nodes, s_edges,c_names,c_values,name):
     with open(name+'.json','w') as file:
         json.dump(data,file)
 ```
-Read
+## **Read**
 
 Read es la función que se encarga de hacer posible el proceso de importar el circuito nuevamente. Primero tima como parámetro el nombre del archivo que busca, para así comenzar a interpretar y formar todas las listas necesarias para que la parte gráfica pueda mostrar el circuito y se vuelva a formar el grafo. Retorna todas las listas que forma con los componentes dentro de una matriz, la cual es enviada a las interfaces para que asignen los valores respectivos del grafo, la lista de nodos, de componentes, de nombre y valores de los componentes
 ```
