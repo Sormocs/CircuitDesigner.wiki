@@ -120,6 +120,7 @@ Algoritmos de ordenamiento QuickSort y ShellSort para ordenar los nodos de forma
 ```
 
 Write
+Write es la funcion encargada de escribir el grafo en un archivo .json para asi poder realizar las funcionalidades tanto de importar como de exportar, recibe el grafo, la posición de los nodos, la lista de las aristas, los nombres y valores de cada componente y el nombre con el que se desea guardar el circuito.
 ```
 def Write(graph, nodes, s_edges,c_names,c_values,name):
     vertexes = graph.GetVertices()
@@ -190,6 +191,8 @@ def Write(graph, nodes, s_edges,c_names,c_values,name):
         json.dump(data,file)
 ```
 Read
+
+Read es la función que se encarga de hacer posible el proceso de importar el circuito nuevamente. Primero tima como parámetro el nombre del archivo que busca, para así comenzar a interpretar y formar todas las listas necesarias para que la parte gráfica pueda mostrar el circuito y se vuelva a formar el grafo. Retorna todas las listas que forma con los componentes dentro de una matriz, la cual es enviada a las interfaces para que asignen los valores respectivos del grafo, la lista de nodos, de componentes, de nombre y valores de los componentes
 ```
 def Read(name):
     with open(name+'.json') as json_file:
