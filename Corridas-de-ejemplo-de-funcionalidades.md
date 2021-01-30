@@ -9,7 +9,7 @@ Está funcionalidad le permite al usuario diseñar, personalizar y editar su cir
 ![](https://github.com/Sormocs/CircuitDesigner/blob/master/Images/Prueba2.png)
 
 Simulació:
-Está funcionalidad le permite al usuario simular el circuito antes diseñado, en el cual se mostraran los valores de mmA y V.
+Está funcionalidad le permite al usuario simular el circuito antes diseñado, en el cual se mostraran los valores de V, ohm y mA.
 
 ![](https://github.com/Sormocs/CircuitDesigner/blob/master/Images/Prueba3.png)
 
